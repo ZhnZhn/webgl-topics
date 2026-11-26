@@ -1,7 +1,7 @@
 "use strict";
 
 exports.__esModule = true;
-exports.SvgArrowDown = exports.Svg100 = exports.Svg = void 0;
+exports.SvgX = exports.SvgArrowDown = exports.Svg100 = exports.Svg = void 0;
 var _jsxRuntime = require("preact/jsx-runtime");
 const SVG_LINECAP_PROPS = {
   strokeWidth: "2",
@@ -39,6 +39,18 @@ const Svg100 = ({
   children: children
 });
 exports.Svg100 = Svg100;
+const S_SVG_X = {
+  padding: 2
+};
+const SvgX = () => (0, _jsxRuntime.jsxs)(Svg100, {
+  style: S_SVG_X,
+  children: [(0, _jsxRuntime.jsx)("path", {
+    d: "M 0,0 L 12,12"
+  }), (0, _jsxRuntime.jsx)("path", {
+    d: "M 12,0 L 0,12"
+  })]
+});
+exports.SvgX = SvgX;
 const SvgArrowDown = props => (0, _jsxRuntime.jsx)(Svg, {
   w: "20",
   focusable: "false",

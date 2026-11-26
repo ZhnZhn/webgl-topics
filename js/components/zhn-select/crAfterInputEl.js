@@ -26,7 +26,7 @@ const crAfterInputEl = (props, state, isShowOption, hToggleOptions) => {
     "data-loader": "circle"
   })] : isLoadingFailed ? [`Loading ${optionNames} Failed`, (0, _jsxRuntime.jsx)(_ButtonCircle.default, {
     className: _CL.CL_SPINNER_FAILED,
-    "data-loader": "circle-failed",
+    dataLoader: "circle-failed",
     onClick: onLoadOption
   })] : [];
 };

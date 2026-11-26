@@ -54,7 +54,13 @@ export const Svg100 = ({
   </svg>
 )
 
-
+const S_SVG_X = { padding: 2 };
+export const SvgX = () => (
+  <Svg100 style={S_SVG_X}>
+    <path d="M 0,0 L 12,12" />
+    <path d="M 12,0 L 0,12" />
+  </Svg100>
+)
 
 export const SvgArrowDown = (props) => (
   <Svg

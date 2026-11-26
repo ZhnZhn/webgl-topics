@@ -1,14 +1,20 @@
 import BtCircle from '../zhn/ButtonCircle2';
+import { SvgX } from '../zhn/Svg';
 
 import {
   CL_FOOTER_NOT_SELECTED,
   CL_FOOTER_BTS,
   CL_FOOTER_INDEX,
-  CL_FOOTER_MARGIN
+  CL_FOOTER_MARGIN,
+  COLOR_OPTIONS_OPEN
 } from './CL';
 
 const S_BT_CIRCLE = {
-  backgroundColor: '#949ab4'
+  backgroundColor: '#e1e1cb',
+  height: '32px',
+  lineHeight: 'unset',
+  padding: '6px',
+  stroke: COLOR_OPTIONS_OPEN
 };
 
 const OptionsFooter = (props) => (
@@ -23,10 +29,12 @@ const OptionsFooter = (props) => (
     </span>
     <span className={CL_FOOTER_BTS}>
       <BtCircle
-         style={S_BT_CIRCLE}
-         caption="CL"
-         onClick={props.onClear}
-      />
+        ariaLabel="Clear input and close options"
+        style={S_BT_CIRCLE}
+        onClick={props.onClear}
+      >
+        <SvgX />
+      </BtCircle>
     </span>
   </div>
 );

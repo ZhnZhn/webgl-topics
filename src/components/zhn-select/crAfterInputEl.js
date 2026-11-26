@@ -38,7 +38,7 @@ const crAfterInputEl = (
             ? [`Loading ${optionNames} Failed`,
                (<BtCircle
                    className={CL_SPINNER_FAILED}
-                   data-loader="circle-failed"
+                   dataLoader="circle-failed"
                    onClick={onLoadOption}
              />)]
             : [];

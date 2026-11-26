@@ -4,10 +4,15 @@ var _interopRequireDefault = require("@babel/runtime/helpers/interopRequireDefau
 exports.__esModule = true;
 exports.default = void 0;
 var _ButtonCircle = _interopRequireDefault(require("../zhn/ButtonCircle2"));
+var _Svg = require("../zhn/Svg");
 var _CL = require("./CL");
 var _jsxRuntime = require("preact/jsx-runtime");
 const S_BT_CIRCLE = {
-  backgroundColor: '#949ab4'
+  backgroundColor: '#e1e1cb',
+  height: '32px',
+  lineHeight: 'unset',
+  padding: '6px',
+  stroke: _CL.COLOR_OPTIONS_OPEN
 };
 const OptionsFooter = props => (0, _jsxRuntime.jsxs)("div", {
   className: _CL.CL_FOOTER_NOT_SELECTED,
@@ -22,9 +27,10 @@ const OptionsFooter = props => (0, _jsxRuntime.jsxs)("div", {
   }), (0, _jsxRuntime.jsx)("span", {
     className: _CL.CL_FOOTER_BTS,
     children: (0, _jsxRuntime.jsx)(_ButtonCircle.default, {
+      ariaLabel: "Clear input and close options",
       style: S_BT_CIRCLE,
-      caption: "CL",
-      onClick: props.onClear
+      onClick: props.onClear,
+      children: (0, _jsxRuntime.jsx)(_Svg.SvgX, {})
     })
   })]
 });
