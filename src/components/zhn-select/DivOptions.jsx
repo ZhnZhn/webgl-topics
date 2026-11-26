@@ -18,9 +18,7 @@ const DivOptions = ({
   domOptions,
   indexActiveOption,
   nFiltered,
-  nAll,
-  onStepUp,
-  onStepDown,
+  nAll,  
   onClear
 }) => {
   const _styleOptions = isShowOption
@@ -45,9 +43,7 @@ const DivOptions = ({
         refIndexNode={refIndexNode}
         indexActiveOption={indexActiveOption}
         nAll={nAll}
-        nFiltered={nFiltered}
-        onStepUp={onStepUp}
-        onStepDown={onStepDown}
+        nFiltered={nFiltered}        
         onClear={onClear}
       />
     </div>

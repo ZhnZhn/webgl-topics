@@ -22,19 +22,7 @@ const OptionsFooter = (props) => (
          : {props.nFiltered}: {props.nAll}
       </span>
     </span>
-    <span className={CL_FOOTER_BTS}>
-      <BtCircle
-         className={CL_FOOTER_MARGIN}
-         style={S_BT_CIRCLE}
-         caption="Dn"
-         onClick={props.onStepDown}
-      />
-      <BtCircle
-         className={CL_FOOTER_MARGIN}
-         style={S_BT_CIRCLE}
-         caption="Up"
-         onClick={props.onStepUp}
-      />
+    <span className={CL_FOOTER_BTS}>      
       <BtCircle
          style={S_BT_CIRCLE}
          caption="CL"

@@ -326,9 +326,7 @@ const InputSelect = (
           domOptions={domOptions}
           indexActiveOption={indexActiveOption}
           nFiltered={nFiltered}
-          nAll={nAll}
-          onStepUp={_stepUpOption}
-          onStepDown={_stepDownOption}
+          nAll={nAll}          
           onClear={clearInput}
         />}
     </div>
