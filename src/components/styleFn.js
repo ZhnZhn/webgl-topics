@@ -12,8 +12,10 @@ export const crCn = (conf1, conf2) => {
     : _cl2 || void 0 ;
 }
 
+export const CL_NOT_SELECTED = "not-selected"
+
 const _fCrStyle = propName => value => ({
   [propName]: value
 });
 
-export conts crColorStyle = _fCrStyle('color')
+export const crColorStyle = _fCrStyle('color')

@@ -1,3 +1,5 @@
+import { CL_NOT_SELECTED } from '../styleFn';
+
 export const CL_ROOT = 'zhn-select';
 
 export const CL_INPUT = `${CL_ROOT}__input`
@@ -20,4 +22,3 @@ export const CL_FOOTER_MARGIN = `${CL_ROOT}__footer--margin`
 
 export const COLOR_OPTIONS_OPEN = "#1b75bb"
 export const COLOR_OPTIONS_CLOSE = "#858585"
-

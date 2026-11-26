@@ -1,4 +1,4 @@
-const CL_NOT_SELECTED = "not-selected";
+import { CL_NOT_SELECTED } from '../styleFn';
 
 const Label = (props) => (
   <label
