@@ -1,8 +1,7 @@
 import BtCircle from '../zhn/ButtonCircle2';
 
 import {
-  CL_FOOTER,
-  CL_NOT_SELECTED,
+  CL_FOOTER_NOT_SELECTED,
   CL_FOOTER_BTS,
   CL_FOOTER_INDEX,
   CL_FOOTER_MARGIN
@@ -13,7 +12,7 @@ const S_BT_CIRCLE = {
 };
 
 const OptionsFooter = (props) => (
-  <div className={`${CL_FOOTER} ${CL_NOT_SELECTED}`}>
+  <div className={CL_FOOTER_NOT_SELECTED}>
     <span className={CL_FOOTER_INDEX}>
       <span ref={props.refIndexNode}>
         {props.indexActiveOption}
