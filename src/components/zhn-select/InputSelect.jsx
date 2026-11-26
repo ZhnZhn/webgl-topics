@@ -326,7 +326,7 @@ const InputSelect = (
           domOptions={domOptions}
           indexActiveOption={indexActiveOption}
           nFiltered={nFiltered}
-          nAll={nAll}          
+          nAll={nAll}
           onClear={clearInput}
         />}
     </div>

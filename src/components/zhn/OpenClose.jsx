@@ -1,6 +1,8 @@
 import { useKeyEnter } from '../hooks/fUseKey';
 import useToggle from '../hooks/useToggle';
 
+import { Svg100 } from './Svg';
+
 const CL_OPEN_CLOSE = "zhn-oc not-selected"
 , CL_SHOW_POPUP = 'show-popup'
 , DF_CAPTION_COLOR = '#af94dc'
@@ -55,21 +57,17 @@ const OpenClose = (props) => {
          onKeyDown={_hKeyDown}
       >
         <div style={S_DIV_SVG}>
-           <svg
-              viewBox="0 0 16 16"
-              width="100%"
-              height="100%"
-              preserveAspectRatio="none"
-              xmlns="http://www.w3.org/2000/svg"
-              style={S_SVG}
-            >
-           <path
-              d={pathV}
-              fill={fillV}
-              strokeWidth="1"
-              stroke={DF_CAPTION_COLOR}
-           />
-           </svg>
+           <Svg100
+             w="16"
+             style={S_SVG}
+           >
+             <path
+                d={pathV}
+                fill={fillV}
+                strokeWidth="1"
+                stroke={DF_CAPTION_COLOR}
+             />
+           </Svg100>
        </div>
        <span style={S_CAPTION} >
           {props.caption}

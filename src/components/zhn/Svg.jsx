@@ -35,6 +35,26 @@ export const Svg = ({
   </svg>
 )
 
+export const Svg100 = ({
+  w=12,
+  h=w,
+  children,
+  ...restProps
+}) => (
+  <svg
+    {..._crWidthHeightViewBoxProps(
+      "100%",
+      "100%",
+      `0 0 ${w} ${h}`
+    )}
+    {...restProps}
+    preserveAspectRatio="none"
+  >
+   {children}
+  </svg>
+)
+
+
 
 export const SvgArrowDown = (props) => (
   <Svg

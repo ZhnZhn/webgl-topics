@@ -5,6 +5,7 @@ exports.__esModule = true;
 exports.default = void 0;
 var _fUseKey = require("../hooks/fUseKey");
 var _useToggle = _interopRequireDefault(require("../hooks/useToggle"));
+var _Svg = require("./Svg");
 var _jsxRuntime = require("preact/jsx-runtime");
 const CL_OPEN_CLOSE = "zhn-oc not-selected",
   CL_SHOW_POPUP = 'show-popup',
@@ -56,12 +57,8 @@ const OpenClose = props => {
       onKeyDown: _hKeyDown,
       children: [(0, _jsxRuntime.jsx)("div", {
         style: S_DIV_SVG,
-        children: (0, _jsxRuntime.jsx)("svg", {
-          viewBox: "0 0 16 16",
-          width: "100%",
-          height: "100%",
-          preserveAspectRatio: "none",
-          xmlns: "http://www.w3.org/2000/svg",
+        children: (0, _jsxRuntime.jsx)(_Svg.Svg100, {
+          w: "16",
           style: S_SVG,
           children: (0, _jsxRuntime.jsx)("path", {
             d: pathV,

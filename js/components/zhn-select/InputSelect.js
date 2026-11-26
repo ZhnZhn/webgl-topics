@@ -23,27 +23,21 @@ const _toItem = (item, propCaption) => ({
   [propCaption]: 'From Input',
   value: item.inputValue
 });
-const _crFooterIndex = _ref => {
-  let {
-    options,
-    initialOptions
-  } = _ref;
-  return [options[0] && options[0].value !== 'noresult' ? options.length : 0, initialOptions ? initialOptions.length : 0];
-};
+const _crFooterIndex = ({
+  options,
+  initialOptions
+}) => [options[0] && options[0].value !== 'noresult' ? options.length : 0, initialOptions ? initialOptions.length : 0];
 const DF_OPTIONS = [];
-const _crInitialStateFromProps = _ref2 => {
-  let {
-    optionName,
-    optionNames,
-    options = DF_OPTIONS
-  } = _ref2;
-  return {
-    value: '',
-    initialOptions: options,
-    options: options,
-    optionNames: optionNames || optionName || ''
-  };
-};
+const _crInitialStateFromProps = ({
+  optionName,
+  optionNames,
+  options = DF_OPTIONS
+}) => ({
+  value: '',
+  initialOptions: options,
+  options: options,
+  optionNames: optionNames || optionName || ''
+});
 const FN_NOOP = () => {};
 const _makeVisibleActiveRowComp = comp => {
   if (comp) {
@@ -256,8 +250,6 @@ const InputSelect = props => {
       indexActiveOption: indexActiveOption,
       nFiltered: nFiltered,
       nAll: nAll,
-      onStepUp: _stepUpOption,
-      onStepDown: _stepDownOption,
       onClear: clearInput
     })]
   });

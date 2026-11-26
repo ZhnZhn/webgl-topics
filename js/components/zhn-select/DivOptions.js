@@ -13,21 +13,18 @@ const S_BLOCK = {
   S_NONE = {
     display: 'none'
   };
-const DivOptions = _ref => {
-  let {
-    refOptionsComp,
-    refIndexNode,
-    rootOptionsStyle,
-    width,
-    isShowOption,
-    domOptions,
-    indexActiveOption,
-    nFiltered,
-    nAll,
-    onStepUp,
-    onStepDown,
-    onClear
-  } = _ref;
+const DivOptions = ({
+  refOptionsComp,
+  refIndexNode,
+  rootOptionsStyle,
+  width,
+  isShowOption,
+  domOptions,
+  indexActiveOption,
+  nFiltered,
+  nAll,
+  onClear
+}) => {
   const _styleOptions = isShowOption ? S_BLOCK : S_NONE,
     _rootWidthStyle = (0, _crStyleWidth.default)(width, _styleOptions);
   return (0, _jsxRuntime.jsxs)("div", {
@@ -47,8 +44,6 @@ const DivOptions = _ref => {
       indexActiveOption: indexActiveOption,
       nAll: nAll,
       nFiltered: nFiltered,
-      onStepUp: onStepUp,
-      onStepDown: onStepDown,
       onClear: onClear
     })]
   });
