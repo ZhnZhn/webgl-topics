@@ -1,13 +1,14 @@
-import { SvgArrowDown } from '../zhn/Svg ;
+import { crColorStyle } from '../styleFn';
+import { SvgArrowDown } from '../zhn/Svg';
 
-import { CL_BT_ARROW } from './CL';
+import { 
+ CL_BT_ARROW,
+ COLOR_OPTIONS_OPEN,
+ COLOR_OPTIONS_CLOSE  
+} from './CL';
 
-const S_SVG_OPEN = {
-  color: "#1b75bb"
-}
-, S_SVG_CLOSE = {
-  color: "#858585"
-};
+const S_SVG_OPEN = crColorStyle(COLOR_OPTIONS_OPEN)
+, S_SVG_CLOSE = crColorStyle(COLOR_OPTIONS_CLOSE);
 
 const ArrowCell = (props) => (
   <button
@@ -18,7 +19,7 @@ const ArrowCell = (props) => (
     onClick={props.onClick}
   >
     <SvgArrowDown 
-       style={props.isShowOption ? S_SVG_OPEN : S_SVG_CLOSE}     
+      style={props.isShowOption ? S_SVG_OPEN : S_SVG_CLOSE}     
     />    
   </button>
 );

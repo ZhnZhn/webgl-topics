@@ -17,3 +17,7 @@ export const CL_FOOTER_NOT_SELECTED = `${CL_FOOTER} ${CL_NOT_SELECTED}`
 export const CL_FOOTER_INDEX = `${CL_ROOT}__footer__index`
 export const CL_FOOTER_BTS = `${CL_ROOT}__footer__bts`
 export const CL_FOOTER_MARGIN = `${CL_ROOT}__footer--margin`
+
+export const COLOR_OPTIONS_OPEN = "#1b75bb"
+export const COLOR_OPTIONS_CLOSE = "#858585"
+
