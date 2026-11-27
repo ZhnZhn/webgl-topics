@@ -4,24 +4,27 @@ import {
   getRefValue
 } from '../uiApi';
 
+import {
+  S_FLEX
+} from '../styleFn';
+
 import Label from '../zhn/Label';
 import InputFloat from '../zhn/InputFloat';
 import ButtonSet from '../zhn/ButtonSet';
 
 const S_ROW = {
-  marginTop: 12,
-  display: 'flex',
-  alignItems: 'center'
+  ...S_FLEX,  
+  alignItems: 'center',
+  marginTop: '12px'
 }
 , S_LABEL = {
   color: 'grey',
-  paddingLeft: 20,
-  paddingRight: 4,
+  padding: '0 4px 0 20px',  
   fontWeight: 'bold',
   fontSize: '16px'
 }
 , S_INPUT_FLOAT = {
-  width: 45
+  width: '45px'
 }
 , FN_NOOP = () => {};
 

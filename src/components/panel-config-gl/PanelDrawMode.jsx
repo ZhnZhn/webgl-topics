@@ -6,10 +6,10 @@ import ButtonSet from '../zhn/ButtonSet';
 import InputSelect from '../zhn-select/InputSelect';
 
 import {
-  OPEN_CLOSE,
-  OC_CHILDREN,
-  OC_DIV,
-  INPUT_SELECT
+  S_OPEN_CLOSE,
+  S_PB_8,
+  S_OC_DIV,
+  S_INPUT_SELECT
 } from './Panel.Style';
 
 const DRAW_MODE_OPTIONS = [
@@ -24,7 +24,7 @@ const DRAW_MODE_OPTIONS = [
 
 const S_BT_SET = {
   position: 'relative',
-  top: -6
+  top: '-6px'
 };
 
 const PanelDrawMode = ({
@@ -45,14 +45,14 @@ const PanelDrawMode = ({
   return (
     <OpenClose
       caption="DrawMode"
-      style={OPEN_CLOSE}
-      childrenStyle={OC_CHILDREN}
+      style={S_OPEN_CLOSE}
+      childrenStyle={S_PB_8}
     >
-      <div style={OC_DIV}>
+      <div style={S_OC_DIV}>
         <InputSelect
           width="170"
           options={DRAW_MODE_OPTIONS}
-          styleRoot={INPUT_SELECT}
+          styleRoot={S_INPUT_SELECT}
           onSelect={setDrawMode}
         />
         <ButtonSet

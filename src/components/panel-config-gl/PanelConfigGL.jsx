@@ -4,8 +4,8 @@ import PanelTranslate from './PanelTranslate';
 import PanelRotate from './PanelRotate';
 
 import {
-  ROOT,
-  ROOT_CAPTION
+  S_ROOT,
+  S_ROOT_CAPTION
 } from './Panel.Style';
 
 const PanelConfigGL = ({
@@ -21,8 +21,8 @@ const PanelConfigGL = ({
       rZ
     } = valuesForInit;
   return (
-    <div style={ROOT}>
-       <span style={ROOT_CAPTION}>
+    <div style={S_ROOT}>
+       <span style={S_ROOT_CAPTION}>
          Config WebGL Topic
        </span>
       <PanelDrawMode

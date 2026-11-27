@@ -4,8 +4,8 @@ import OpenClose from '../zhn/OpenClose';
 import RowProp from './RowProp';
 
 import {
-  OPEN_CLOSE,
-  OC_CHILDREN
+  S_OPEN_CLOSE,
+  S_PB_8
 } from './Panel.Style';
 
 const PanelTranslate = ({
@@ -18,8 +18,8 @@ const PanelTranslate = ({
   return (
     <OpenClose
       caption="Translate"
-      style={OPEN_CLOSE}
-      childrenStyle={OC_CHILDREN}
+      style={S_OPEN_CLOSE}
+      childrenStyle={S_PB_8}
     >
       <RowProp
         labelBy="Z"

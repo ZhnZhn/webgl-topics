@@ -4,9 +4,9 @@ import OpenClose from '../zhn/OpenClose';
 import RowProp from './RowProp';
 
 import {
-  OPEN_CLOSE,
-  OC_CHILDREN,
-  LABEL_PERSPECTIVE
+  S_OPEN_CLOSE,
+  S_PB_8,
+  S_LABEL_PERSPECTIVE
 } from './Panel.Style';
 
 const PanelPerspective = ({
@@ -20,15 +20,15 @@ const PanelPerspective = ({
   return (
     <OpenClose
        caption="Perspective"
-       style={OPEN_CLOSE}
-       childrenStyle={OC_CHILDREN}
+       style={S_OPEN_CLOSE}
+       childrenStyle={S_PB_8}
     >
       <RowProp
          labelBy="Near"
          inputId="pNear"
          value={perspectiveNear}
          propKey="perspectiveNear"
-         styleLabel={LABEL_PERSPECTIVE}
+         styleLabel={S_LABEL_PERSPECTIVE}
          onGetComp={onGetComp}
          fnAfterSet={_fnAfterSet}
       />
@@ -36,7 +36,7 @@ const PanelPerspective = ({
          labelBy="Far"
          inputId="pFar"
          value={perspectiveFar}
-         styleLabel={LABEL_PERSPECTIVE}
+         styleLabel={S_LABEL_PERSPECTIVE}
          propKey="perspectiveFar"
          onGetComp={onGetComp}
          fnAfterSet={_fnAfterSet}

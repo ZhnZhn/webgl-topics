@@ -2,7 +2,7 @@ import OpenClose from '../zhn/OpenClose';
 import RowProp from './RowProp';
 
 import {
-  OPEN_CLOSE
+  S_OPEN_CLOSE
 } from './Panel.Style'
 
 const PanelRotate = ({
@@ -14,7 +14,7 @@ const PanelRotate = ({
   <OpenClose
      isClose={true}
      caption="Rotate"
-     style={OPEN_CLOSE}
+     style={S_OPEN_CLOSE}
   >
     <RowProp
        labelBy="X"
