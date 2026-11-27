@@ -1,7 +1,13 @@
+import {
+  S_BLOCK,
+  S_INLINE_BLOCK,
+  S_NONE
+} from '../styleFn';
+
 import { useKeyEnter } from '../hooks/fUseKey';
 import useToggle from '../hooks/useToggle';
 
-import { Svg100 } from './Svg';
+import { Svg } from './Svg';
 
 const CL_OPEN_CLOSE = "zhn-oc not-selected"
 , CL_SHOW_POPUP = 'show-popup'
@@ -10,21 +16,20 @@ const CL_OPEN_CLOSE = "zhn-oc not-selected"
   lineHeight: 1.5,
   backgroundColor: '#4d4d4d'
 }
-, S_CAPTION = {
-  color: DF_CAPTION_COLOR,
-  paddingLeft: 4,
+, S_BT = {
   fontWeight: 'bold',
   fontSize: '16px',
   cursor: 'pointer'
 }
-, S_DIV_SVG = {
-  display: 'inline-block',
-  width: 16,
-  height: 16,
+, S_SVG = {
+  ...S_INLINE_BLOCK,
+  verticalAlign: 'text-top'
 }
-, S_SVG = { display: 'inline-block' }
-, S_BLOCK = { display: 'block' }
-, S_NONE = { display: 'none' };
+, S_CAPTION = {
+  color: DF_CAPTION_COLOR,
+  paddingLeft: '4px'
+};
+
 
 const PATH_OPEN = 'M 2,14 L 14,14 14,2 2,14'
 , FILL_OPEN = DF_CAPTION_COLOR
@@ -52,26 +57,24 @@ const OpenClose = (props) => {
          role="button"
          tabIndex="0"
          className={CL_OPEN_CLOSE}
-         style={props.toogleStyle}
+         style={{...S_BT, ...props.toogleStyle}}
          onClick={toggleIsOpen}
          onKeyDown={_hKeyDown}
-      >
-        <div style={S_DIV_SVG}>
-           <Svg100
-             w="16"
-             style={S_SVG}
-           >
-             <path
-                d={pathV}
-                fill={fillV}
-                strokeWidth="1"
-                stroke={DF_CAPTION_COLOR}
-             />
-           </Svg100>
-       </div>
-       <span style={S_CAPTION} >
+      >        
+        <Svg
+          w="16"
+          style={S_SVG}
+        >
+          <path
+            d={pathV}
+            fill={fillV}
+            strokeWidth="1"
+            stroke={DF_CAPTION_COLOR}
+          />
+        </Svg>      
+        <span style={S_CAPTION} >
           {props.caption}
-       </span>
+        </span>
     </div>
     <div
       aria-expanded={isOpen}
