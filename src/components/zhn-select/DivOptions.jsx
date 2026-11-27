@@ -1,13 +1,15 @@
 import {
+  S_BLOCK,
+  S_NONE
+} from '../styleFn';
+
+import {
   CL_OPTIONS,
   CL_OPTIONS_DIV
 } from './CL';
 
 import crStyleWidth from './crStyleWidth';
 import OptionsFooter from './OptionsFooter';
-
-const S_BLOCK = { display: 'block' }
-, S_NONE = { display: 'none' };
 
 const DivOptions = ({
   refOptionsComp,

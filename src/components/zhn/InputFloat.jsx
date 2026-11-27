@@ -8,21 +8,26 @@ import {
   useImperativeHandle
 } from '../uiApi';
 
+import {
+  S_INLINE,
+  S_INLINE_BLOCK,
+  crBorderColorStyle
+} from '../styleFn';
+
 const CL_BT_ARROW = 'bt-arrow'
 , S_ROOT = {
+  ...S_INLINE_BLOCK,
   position: 'relative',
-  display: 'inline-block',
   backgroundColor: 'rgb(225, 225, 203)',
   margin: '0 5px',
   boxShadow: '0 2px 2px 0 rgba(0,0,0,0.3), 0 0 0 1px rgba(0,0,0,0.1)'
 }
-, S_DIV_INPUT = { display: 'inline-block' }
 , S_INPUT = {
-  display : 'inline',
+  ...S_INLINE,
   color: 'green',
-  width: 40,
-  height: 26,
-  marginRight: 5,
+  width: '40px',
+  height: '26px',
+  marginRight: '5px',
   fontSize: '16px',
   fontWeight: 'bold',
   backgroundColor : '#e1e1cb',
@@ -38,12 +43,12 @@ const CL_BT_ARROW = 'bt-arrow'
   borderColor: 'red',
   borderImage: 'none',
 }
-, S_VALID_CHANGED = { borderColor: '#673ab7' }
-, S_VALID_NOT_CHANGED = { borderColor: '#9e9e9e' }
-, S_NOT_VALID = { borderColor: '#f44336' }
+, S_VALID_CHANGED = crBorderColorStyle('#673ab7')
+, S_VALID_NOT_CHANGED = crBorderColorStyle('#9e9e9e')
+, S_NOT_VALID = crBorderColorStyle('#f44336')
 /*
 , S_ARROW = {
-  display: 'inline-block',
+  ...S_INLINE_BLOCK,
   position: 'relative',
   borderColor: 'rgb(103, 58, 183) transparent transparent',
   borderStyle: 'solid',
@@ -52,13 +57,13 @@ const CL_BT_ARROW = 'bt-arrow'
 }
 */
 , S_BT_PLUS = {
-  top: -16,
+  top: '-16px',
   margin: '0 6px',
   transform: 'rotateX(180deg)'
 }
 , S_BT_MINUS = {
-  top: -12,
-  marginRight: 6
+  top: '-12px',
+  marginRight: '6px'
 };
 
 const FN_NOOP = () => {};
@@ -221,7 +226,7 @@ const InputFloat = (
          style={S_BT_PLUS}
          onClick={_increaseOnStep}
       />
-      <div style={S_DIV_INPUT}>
+      <div style={S_INLINE_BLOCK}>
         <input
           ref={_refInput}
           id={id}
