@@ -1,5 +1,10 @@
-import fnGL from '../gl-fn/fnGL';
-import { crTopicLink } from './helperFn';
+import {
+  crGlBuffer,
+  crGlAttrib
+} from '../gl-fn/fnGL';
+import { 
+  crTopicLink 
+} from './helperFn';
 
 const CoronaSample = {
 
@@ -34,12 +39,13 @@ const CoronaSample = {
 
     const { gl, shaderProgram } = target;
 
-    target.buffer = fnGL.createBuffer(gl, new Float32Array(vertices))
-    fnGL.createAttrib(
+    target.buffer = crGlBuffer(gl, new Float32Array(vertices))
+    crGlAttrib(
       gl, shaderProgram, "coords", 3,
       Float32Array.BYTES_PER_ELEMENT*7, 0,
       false
-    ).createAttrib(
+    )
+    crGlAttrib(
       gl, shaderProgram, "colors", 4,
       Float32Array.BYTES_PER_ELEMENT*7,
       Float32Array.BYTES_PER_ELEMENT*3

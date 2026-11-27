@@ -1,5 +1,10 @@
-import fnGL from '../gl-fn/fnGL';
-import { crTopicLink } from './helperFn';
+import {
+  crGlBuffer,
+  crGlAttrib
+} from '../gl-fn/fnGL';
+import { 
+  crTopicLink 
+} from './helperFn';
 
 const Cube = {
   valuesForInit: {
@@ -22,14 +27,15 @@ const Cube = {
 
 
     target.vertexCount = vertices.length / 7;
-    const { gl, shaderProgram } = target
+    const { gl, shaderProgram } = target;
 
-    target.buffer = fnGL.createBuffer(gl, new Float32Array(vertices))
-    fnGL.createAttrib(
-        gl, shaderProgram, "coords", 3,
-        Float32Array.BYTES_PER_ELEMENT*7, 0,
-        false
-     ).createAttrib(
+    target.buffer = crGlBuffer(gl, new Float32Array(vertices))
+    crGlAttrib(
+      gl, shaderProgram, "coords", 3,
+      Float32Array.BYTES_PER_ELEMENT*7, 0,
+      false
+    )
+    crGlAttrib(
       gl, shaderProgram, "colors", 4,
       Float32Array.BYTES_PER_ELEMENT*7,
       Float32Array.BYTES_PER_ELEMENT*3
@@ -47,7 +53,7 @@ const Cube = {
   ];
   target.indexCount = indices.length;
   const { gl } = target
-  target.indexBuffer = fnGL.createBuffer(
+  target.indexBuffer = crGlBuffer(
     gl, new Uint8Array(indices), "ELEMENT_ARRAY_BUFFER"
   );
 },

@@ -1,5 +1,10 @@
-import fnGL from '../gl-fn/fnGL';
-import { crTopicLink } from './helperFn';
+import {
+  crGlBuffer,
+  crGlAttrib
+} from '../gl-fn/fnGL';
+import { 
+  crTopicLink 
+} from './helperFn';
 
 const TextureImage = {
   vertexShaderCode: `
@@ -47,17 +52,18 @@ const TextureImage = {
     ]
     target.vertexCount = vertices.length / 4;
     const { gl, shaderProgram } = target;
-    target.buffer = fnGL.createBuffer(gl, new Float32Array(vertices))
-    fnGL.createAttrib(
+    target.buffer = crGlBuffer(gl, new Float32Array(vertices))
+    crGlAttrib(
       gl, shaderProgram, "coords", 2,
       Float32Array.BYTES_PER_ELEMENT*4, 0,
       false
-    ).createAttrib(
+    )
+    crGlAttrib(
       gl, shaderProgram, "textureCoords", 2,
       Float32Array.BYTES_PER_ELEMENT*4,
       Float32Array.BYTES_PER_ELEMENT*2,
       false
-    );
+   );
   },
 
   loadTexture: (target) => {

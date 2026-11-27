@@ -1,4 +1,7 @@
-import fnGL from '../gl-fn/fnGL';
+import {
+  rotateGlMatrix,
+  translateGlMatrix
+} from '../gl-fn/fnGL';
 
 const draw = (
   config
@@ -19,9 +22,9 @@ const draw = (
 
     if (isAnimate){
 
-      fnGL.rotateMatrix(config)
+      rotateGlMatrix(config)
       if(isDynamicTranslate){
-        fnGL.translateMatrix(config)
+        translateGlMatrix(config)
       }
 
       gl.uniformMatrix4fv(matrixLocation, false, matrix);

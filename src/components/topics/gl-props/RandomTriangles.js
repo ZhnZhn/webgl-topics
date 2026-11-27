@@ -1,5 +1,10 @@
-import fnGL from '../gl-fn/fnGL';
-import { crTopicLink } from './helperFn';
+import {
+  crGlBuffer,
+  crGlAttrib
+} from '../gl-fn/fnGL';
+import { 
+  crTopicLink 
+} from './helperFn';
 
 const _mathRandom = Math.random;
 
@@ -24,11 +29,11 @@ const RandomTriangles = {
       colors.push(1);
     }
 
-    target.buffer = fnGL.createBuffer(gl, new Float32Array(vertices));
-    fnGL.createAttrib(gl, shaderProgram, "coords", 3);
+    target.buffer = crGlBuffer(gl, new Float32Array(vertices));
+    crGlAttrib(gl, shaderProgram, "coords", 3);
 
-    target.colorBuffer = fnGL.createBuffer(gl, new Float32Array(colors));
-    fnGL.createAttrib(gl, shaderProgram, "colors", 4)
+    target.colorBuffer = crGlBuffer(gl, new Float32Array(colors));
+    crGlAttrib(gl, shaderProgram, "colors", 4)
   },
 
   clearBuffers: (target) => {

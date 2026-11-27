@@ -1,5 +1,10 @@
-import fnGL from '../gl-fn/fnGL';
-import { crTopicLink } from './helperFn';
+import {
+  crGlBuffer,
+  crGlAttrib
+} from '../gl-fn/fnGL';
+import { 
+  crTopicLink 
+} from './helperFn';
 
 
 const CubeWithLight = {
@@ -54,13 +59,13 @@ const CubeWithLight = {
 target.vertexCount = vertices.length / 3;
 const { gl, shaderProgram } = target;
 
-target.buffer = fnGL.createBuffer(gl, new Float32Array(vertices))
-fnGL.createAttrib(
-    gl, shaderProgram, "coords", 3,
-    0, 0,
-    false
- );
- const normals = [
+target.buffer = crGlBuffer(gl, new Float32Array(vertices))
+crGlAttrib(
+  gl, shaderProgram, "coords", 3,
+  0, 0,
+  false
+);
+const normals = [
    0, 0, 1,   0, 0, 1,   0, 0, 1,   0, 0, 1,
    0, 1, 0,   0, 1, 0,   0, 1, 0,   0, 1, 0,
    0, 0, -1,  0, 0, -1,  0, 0, -1,  0, 0, -1,
@@ -69,11 +74,11 @@ fnGL.createAttrib(
    1, 0, 0,   1, 0, 0,   1, 0, 0,   1, 0, 0
 ];
 
-target.normalBuffer = fnGL.createBuffer(gl, new Float32Array(normals))
-fnGL.createAttrib(
-    gl, shaderProgram, "normal", 3,
-    0, 0
- );
+target.normalBuffer = crGlBuffer(gl, new Float32Array(normals))
+crGlAttrib(
+  gl, shaderProgram, "normal", 3,
+  0, 0
+);
 
  const lightColor = gl.getUniformLocation(shaderProgram, "lightColor");
  gl.uniform3f(lightColor, 1, 1, 1);
@@ -93,7 +98,7 @@ fnGL.createAttrib(
   ];
   target.indexCount = indices.length;
   const { gl } = target
-  target.indexBuffer = fnGL.createBuffer(
+  target.indexBuffer = crGlBuffer(
     gl, new Uint8Array(indices), "ELEMENT_ARRAY_BUFFER"
   )
 },
