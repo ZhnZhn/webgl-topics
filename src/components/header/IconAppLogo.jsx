@@ -1,3 +1,4 @@
+import { Svg } from '../zhn/Svg';
 import { S_SVG } from './SvgStyle';
 
 const _crRect = (
@@ -25,18 +26,15 @@ const IconAppLogo = (props) => (
      className={props.className}
      title={props.title}
   >
-    <svg
+    <Svg
       {...S_SVG}
-      viewBox="0 0 32 32"
-      xmlns="http://www.w3.org/2000/svg"
+      w="32"      
       strokeMiterlimit="2"
-      strokeWidth="2"
-      aria-hidden="true"
     >      
       {_crRect(194, 1.5, 19, 12.5, 11, "#8ecc2d")}
       {_crRect(204.5, 17.5, 9, 13.5, 18, "#232f3b")}
       {_crRect(204.5, 3.5, 2.5, 11, 10, "#a487d4")}
-    </svg>
+    </Svg>
   </span>
 );
 
