@@ -19,3 +19,7 @@ const _fCrStyle = propName => value => ({
 });
 
 export const crColorStyle = _fCrStyle('color')
+
+const _crDisplayStyle = _fCrStyle('display');
+export const S_INLINE_BLOCK = _crDisplayStyle('inline-block')
+export const S_FLEX = _crDisplayStyle('flex')
