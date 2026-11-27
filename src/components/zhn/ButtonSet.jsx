@@ -8,12 +8,12 @@ const CL_BT = "bt"
   color: '#fefcff',
   height: 30,
   padding: '4px 6px',
-  marginLeft: 16,
+  marginLeft: '16px',
   fontSize: '16px',
   fontWeight: 'bold',
   backgroundColor: '#673ab7',
   border: '2px solid #673ab7',
-  borderRadius: 8
+  borderRadius: '8px'
 }
 , S_VALID_CHANGED = {
   border: '2px solid #673ab7'

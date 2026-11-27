@@ -8,7 +8,7 @@ const SIDEBAR = "sidebar"
 , CL_SIDEBAR_MENU = `${SIDEBAR}__menu`
 
 , S_MENU = { borderRight: '1px solid black' }
-, S_MENU_TOGGLE = { paddingLeft: 6 };
+, S_MENU_TOGGLE = { paddingLeft: '6px' };
 
 const TopicMenu = () => {
   const topicId = useTopicId();

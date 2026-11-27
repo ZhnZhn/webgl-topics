@@ -4,11 +4,11 @@ const CL_BT = "bt"
   position: 'relative',
   color: '#673ab7',
   padding: '6px 8px',
-  marginLeft: 16,
+  marginLeft: '16px',
   fontSize: '16px',
   fontWeight: 'bold',
   border: '2px solid #673ab7',
-  borderRadius: 8
+  borderRadius: '8px'
 };
 
 const Button = (props) => (

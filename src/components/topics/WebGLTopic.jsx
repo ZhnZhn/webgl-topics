@@ -14,16 +14,16 @@ import TopicLink from './TopicLink';
 const WIDTH = 500
 , HEIGHT = 500
 , S_ROOT = {
-  position : 'relative',
-  float : 'left'
+  position: 'relative',
+  float: 'left'
 }
 , S_CANVAS = {
   borderRadius: '2px'
 }
 , S_BT_RUN = {
   position: 'absolute',
-  top: 8,
-  right : 8
+  top: '8px',
+  right: '8px'
 };
 
 
